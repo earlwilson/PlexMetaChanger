@@ -1,0 +1,11 @@
+{
+  "name": "plex-meta-changer",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter client run dev",
+    "dev:server": "cd server && RELOAD=true python main.py",
+    "dev:all": "pnpm run dev:server & pnpm run dev",
+    "build": "pnpm --filter client run build",
+    "test": "pnpm --filter client run test"
+  }
+}

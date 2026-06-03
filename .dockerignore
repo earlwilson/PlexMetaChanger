@@ -1,0 +1,29 @@
+# Dependencies
+node_modules
+**/node_modules
+.pnpm-store
+
+# Build output (rebuilt inside the image)
+client/dist
+
+# Python caches / virtualenvs
+**/__pycache__
+**/*.pyc
+.venv
+venv
+server/.venv
+
+# Local configuration & secrets (mounted at runtime, not baked into image)
+server/config.json
+config.json
+
+# Editor / OS cruft
+.git
+.gitignore
+.idea
+.vscode
+.DS_Store
+
+# Docs / meta
+README.md
+*.log

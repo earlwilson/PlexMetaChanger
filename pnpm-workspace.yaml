@@ -1,0 +1,10 @@
+packages:
+  - "client"
+
+# Allow esbuild to run its install script (fetches its native binary).
+# pnpm 11+ uses `allowBuilds`; `onlyBuiltDependencies` kept for pnpm 10.
+allowBuilds:
+  esbuild: true
+
+onlyBuiltDependencies:
+  - esbuild

@@ -1,0 +1,14 @@
+services:
+  plex-meta-changer:
+    build: .
+    image: plex-meta-changer:latest
+    container_name: plex-meta-changer
+    ports:
+      - "3001:3001"
+    environment:
+      # Where the app reads/writes its configuration (Plex/Sonarr/Radarr creds)
+      CONFIG_PATH: /config/config.json
+    volumes:
+      # Persist configuration across container rebuilds
+      - ./data:/config
+    restart: unless-stopped

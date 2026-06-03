@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx ctx7@latest:*)",
+      "WebFetch(domain:github.com)",
+      "Bash(curl -s https://raw.githubusercontent.com/LukeHagar/plexjs/main/docs/sdks/library/README.md)",
+      "Bash(curl -s https://raw.githubusercontent.com/LukeHagar/plexjs/main/docs/sdks/content/README.md)",
+      "Bash(curl -s \"https://api.github.com/repos/LukeHagar/plexjs/contents/src/models/operations\")",
+      "Bash(curl -s https://raw.githubusercontent.com/LukeHagar/plexjs/main/src/models/operations/editmetadataitem.ts)",
+      "Bash(curl -s https://raw.githubusercontent.com/LukeHagar/plexjs/main/src/models/operations/)",
+      "Bash(curl -s \"https://raw.githubusercontent.com/LukeHagar/plexjs/main/docs/sdks/library/README.md\")",
+      "Bash(grep \"| \\\\`\")",
+      "WebSearch",
+      "WebFetch(domain:plexapi.dev)",
+      "WebFetch(domain:forums.plex.tv)",
+      "Bash(pnpm --version)",
+      "Bash(pnpm create:*)",
+      "Bash(pnpm install:*)"
+    ]
+  }
+}
