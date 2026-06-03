@@ -58,7 +58,7 @@ describe('Config Store', () => {
       vi.mocked(updateConfig).mockResolvedValue({ configured: true });
 
       const store = useConfigStore();
-      await store.saveConfig('http://localhost:32400', 'mytoken123');
+      await store.saveConfig({ plexUrl: 'http://localhost:32400', plexToken: 'mytoken123' });
 
       expect(store.isConfigured).toBe(true);
       expect(store.plexUrl).toBe('http://localhost:32400');
@@ -71,7 +71,9 @@ describe('Config Store', () => {
       });
 
       const store = useConfigStore();
-      await expect(store.saveConfig('http://localhost:32400', 'bad')).rejects.toBeTruthy();
+      await expect(
+        store.saveConfig({ plexUrl: 'http://localhost:32400', plexToken: 'bad' }),
+      ).rejects.toBeTruthy();
       expect(store.error).toBe('Bad token');
     });
   });

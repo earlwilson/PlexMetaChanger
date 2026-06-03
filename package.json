@@ -6,6 +6,12 @@
     "dev:server": "cd server && RELOAD=true python main.py",
     "dev:all": "pnpm run dev:server & pnpm run dev",
     "build": "pnpm --filter client run build",
-    "test": "pnpm --filter client run test"
+    "typecheck": "pnpm --filter client run typecheck",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "packageManager": "pnpm@11.5.1",
+  "devDependencies": {
+    "vitest": "^3.2.0"
   }
 }

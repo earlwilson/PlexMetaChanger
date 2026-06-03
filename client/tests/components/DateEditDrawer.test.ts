@@ -1,5 +1,6 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { mount } from '@vue/test-utils';
+import { createPinia } from 'pinia';
 import PrimeVue from 'primevue/config';
 import ToastService from 'primevue/toastservice';
 import DateEditDrawer from '../../src/components/items/DateEditDrawer.vue';
@@ -37,7 +38,7 @@ function mountPanel(props = {}) {
       ...props,
     },
     global: {
-      plugins: [PrimeVue, ToastService],
+      plugins: [PrimeVue, ToastService, createPinia()],
     },
   });
 }

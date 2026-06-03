@@ -12,7 +12,9 @@ function loadTablePrefs() {
 }
 
 function saveTablePrefs(prefs: { sortField: string; sortOrder: string; pageSize: number }) {
-  localStorage.setItem('pmc-table-prefs', JSON.stringify(prefs));
+  try {
+    localStorage.setItem('pmc-table-prefs', JSON.stringify(prefs));
+  } catch {}
 }
 
 export const useLibraryStore = defineStore('library', () => {
